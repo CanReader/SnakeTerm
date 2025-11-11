@@ -1,0 +1,8 @@
+#pragma once
+
+/* Generated version config for the snake project */
+#define SNAKE_VERSION_MAJOR @PROJECT_VERSION_MAJOR@
+#define SNAKE_VERSION_MINOR @PROJECT_VERSION_MINOR@
+#define SNAKE_VERSION_PATCH 0
+#define SNAKE_VERSION "@PROJECT_VERSION@"
+#define SNAKE_CMAKE_GENERATOR "@CMAKE_GENERATOR@"
